@@ -1,0 +1,87 @@
+.goals-page { display: flex; flex-direction: column; gap: 1.5rem; max-width: 700px; }
+
+.goal-progress-card { }
+.gp-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1.5rem;
+}
+.gp-header h2 { font-size: 1.1rem; font-weight: 700; margin-bottom: 0.25rem; }
+.gp-sub { color: var(--text-muted); font-size: 0.9rem; }
+.achievement-badge {
+  background: rgba(16,185,129,0.15);
+  color: var(--success);
+  border: 1px solid rgba(16,185,129,0.3);
+  padding: 0.4rem 0.9rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.gp-numbers {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+.gp-current { font-size: 2.5rem; font-weight: 800; color: var(--primary); }
+.gp-sep { font-size: 2rem; color: var(--text-dim); }
+.gp-target { font-size: 2rem; font-weight: 700; color: var(--text-muted); }
+.gp-unit { font-size: 1rem; color: var(--text-muted); margin-left: 0.25rem; }
+.gp-percent {
+  margin-left: auto;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+.gp-percent.done { color: var(--success); }
+
+.progress-bar-lg {
+  height: 16px;
+  background: var(--bg-card2);
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 0.75rem;
+}
+.progress-fill-lg {
+  height: 100%;
+  border-radius: 8px;
+  transition: width 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+  min-width: 4px;
+}
+.gp-remaining { font-size: 0.88rem; color: var(--text-muted); }
+
+.goal-type-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+}
+@media (max-width: 600px) { .goal-type-grid { grid-template-columns: 1fr; } }
+
+.goal-type-card {
+  background: var(--bg-card2);
+  border: 2px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 1rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: block;
+}
+.goal-type-card:hover { border-color: var(--primary); }
+.goal-type-card.selected { border-color: var(--primary); background: rgba(99,102,241,0.1); }
+.gt-label { font-size: 0.9rem; font-weight: 600; margin-bottom: 0.4rem; }
+.gt-desc { font-size: 0.78rem; color: var(--text-muted); line-height: 1.4; }
+
+.tips-card { background: var(--bg-card2); }
+.tips-grid { display: flex; flex-direction: column; gap: 0.75rem; }
+.tip {
+  display: flex;
+  gap: 0.75rem;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+.tip span:first-child { font-size: 1.1rem; flex-shrink: 0; }
+.tip strong { color: var(--text); }
