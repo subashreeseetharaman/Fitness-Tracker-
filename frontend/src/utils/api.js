@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: '/api',
+  baseURL: 'https://fitness-tracker-xw7p.onrender.com',
 });
 
 api.interceptors.request.use(config => {
